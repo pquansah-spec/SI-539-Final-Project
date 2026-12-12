@@ -421,6 +421,7 @@ nav a.active {
 }
 .blue-text {
     color: #5aa9ff;
+    text-decoration: underline;
 }
 
 /* Flip card */
