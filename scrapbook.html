@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Scrapbook Library | PHAUNS WRLD</title>
+</head>
+<body>
+    <a class="skip" href="#main-content">Skip to Main Content</a>
+
+    <header>
+         <a href="index.html" class="logo">
+            <!-- Courtesy of Stephen Gibb. “Over and Over, Just Out of Reach" © 2024 Stephen Gibb-->
+            <img
+                src="images/Stephen Gib Image.png"
+                alt=" A pop surrealism painting of a green and blue face grinning, with miscellaneous objects like a clown mask, skull, and ballon on the top of the face; representing PHAUNS WRLD"
+                width="60"
+            >
+            PHAUNS WRLD
+        </a>
+
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Audio Passport</a></li>
+                <li><a href="cookbook.html">Visual Cookbook</a></li>
+                <li><a href="scrapbook.html"class="active">Scrapbook Library</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="main" tabindex="-1">
+
+    <section class="hero">
+    <h1>MY FLYER SCRAPBOOK LIBRARY</h1>
+    <p>
+        A look back at the events I've been part of and the
+        nights I've DJ'd.</p> <p><strong>Click through the event flyers to reveal
+        a photo from the event itself.</p></strong>
+         <p class="blue-text"><strong>
+        One of them will also reveal
+        audio from that setlist. Try to guess which one!
+    </strong></p>
+</section>
+        <section class="photo-gallery">
+            <h2>Events &amp; Flyers</h2>
+
+            <div class="photo-grid">
+
+                <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/IMG_4268.jpg" alt=" A flyer for an Archive Sale for Mowalola on June 14th in London, UK">
+                            <img class="photo-back"  src="images/Screenshot 2.png" alt="A view of a CDJ DJ controller in a store next to various handbags and hats">
+                        </span>
+                    </button>
+                </figure>
+
+                <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/IMG_7528.jpg" alt="A party flyer for ZUCTSUJ Revolution on December 6, 2024 at Pizza Cat in Ann Arbor, MI ">
+                            <img class="photo-back"  src="images/Screenshot 3.png" alt=" A view of a CDJ DJ controller in front of a bar at night">
+                        </span>
+                    </button>
+                </figure>
+
+                 <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/IMG_7523.jpg" alt="A halloween party flyer on October 24, 2026 at Forum in Columbus, OH">
+                            <img class="photo-back"  src="images/Screenshot 5.png" alt="DJ Phauns behind a DJ controller in a club setting">
+                        </span>
+                    </button>
+                    <iframe class="sc-player" title="2026 Halloween Party Full Set on SoundCloud" loading="lazy" allow="autoplay; encrypted-media"
+                            src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/soundcloud%253Atracks%253A2430046446&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true"></iframe>
+                </figure>
+
+                <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/IMG_7526.jpg" alt=" A party flyer for Summer Bash on July 11, 2026 at Classic Victory's Columbus, OH">
+                            <img class="photo-back"  src="images/Screenshot 4.png" alt="A Pioneer DJ controller on a table outside at night">
+                        </span>
+                    </button>
+                </figure>
+
+                <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/IMG_7525.jpg" alt="A party flyer for the Street to Vintage BAck to School Pop up on Septemeber 5, 2026 in Columbus, OH">
+                            <img class="photo-back"  src="images/Screenshot 1.png" alt="A Pioneer DJ controller on a white table during the day">
+                        </span>
+                    </button>
+                </figure>
+
+                <figure class="photo-item">
+                    <button class="photo-card">
+                        <span class="photo-inner">
+                            <img class="photo-front" src="images/FREE.JPEG" alt="A party flyer for a World Cup Day party on July 5, 2026 at Classic Victory's in Columbus OH">
+                            <img class="photo-back"  src="images/Screenshot 6.png" alt="A strobe light pointed on DJ Phauns behind a stage">
+                        </span>
+                    </button>
+                </figure>
+
+            </div>
+        </section>
+
+    </main>
+
+     <footer>
+
+        <p>PHAUNS WRLD.</p>
+
+        <p> A Blend of many Sounds and Flavors.</p>
+
+        <p>&copy; 2026 PHAUNS WRLD. All rights reserved.</p>
+
+    </footer>
+
+    <script>
+        document.querySelectorAll('.photo-card').forEach(card => {
+            card.addEventListener('click', () => {
+                card.classList.toggle('is-flipped');
+            });
+        });
+
+    <!--Sought out assistance from Mozilla, to know how to turn on and off a tag w/ Javascrip https://developer.mozilla.org/en-US/docs/Web/API/Element/classList-->
+    </script>
+
+</body>
+</html>

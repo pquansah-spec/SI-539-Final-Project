@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+
+    <meta name="description" content="PHAUNS WRLD - Explore music, culture, and DJ mixes from around the world.">
+
+    <title>PHAUNS WRLD | Music Without Borders</title>
+    <link rel="stylesheet" href="css/html5reset.css">
+    <link rel="stylesheet" href="css/style.css">
+
+<!-- =========================
+   This is the CSS map tmeplate I sourced from Leaflet.js Quick Start Guide.
+========================= -->
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.1/dist/leaflet.css"
+    >
+<!-- =========================
+   This is the map import sourced I from Leaflet.js Quick Start Guide.
+========================= -->
+
+    <script type="importmap">
+    {
+        "imports": {
+            "leaflet": "https://cdn.jsdelivr.net/npm/leaflet@2.0.0-beta.1/dist/leaflet.js"
+        }
+    }
+    </script>
+</head>
+
+<body>
+
+    <a class="skip" href="#main-content">Skip to Main Content</a>
+
+
+    <header>
+
+        <a href="index.html" class="logo">
+            <!-- Courtesy of Stephen Gibb. “Over and Over, Just Out of Reach" © 2024 Stephen Gibb-->
+            <img
+                src="images/Stephen Gib Image.png"
+                alt="A pop surrealism painting of a green and blue face grinning, with miscellaneous objects like a clown mask, skull, and balloon on the top of the face; representing PHAUNS WRLD"
+                width="60"
+            >
+            PHAUNS WRLD
+        </a>
+
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html" class="active">Audio Passport</a></li>
+                <li><a href="cookbook.html">Visual Cookbook</a></li>
+                <li><a href="scrapbook.html">Scrapbook Library</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+
+
+    <main id="main-content">
+
+
+        <section class="hero">
+
+            <h1>WELCOME TO MY WORLD OF MUSIC</h1>
+
+            <p>
+                What's up, I'm Phauns!
+                This site is a reflection of my relationship with
+                <strong>music, cooking, and travel</strong>. It's inspired by the places
+                I've traveled and different musical influences
+                through my perspective as a DJ. Each mix I create, I value as my own mixture of sounds and blends sort of a chef cooking their specialty dishes.
+            </p>
+
+            <a href="#world-map-section" class="button">
+                Explore my world of mixes.
+            </a>
+
+        </section>
+
+
+        <section class="world-section" id="world-map-section">
+
+            <h2>Sounds Around the World</h2>
+
+            <p>
+                Explore the sounds,
+                and musical influences behind the mixes I made while in different countries.
+                <strong>Select a location to discover its sound.</strong>
+            </p>
+
+
+            <!-- MIX POPUP -->
+            <div
+                id="mix-popup"
+                class="mix-popup"
+                hidden
+            >
+
+                <button
+                    id="close-popup"
+                    type="button"
+                    aria-label="Close mix popup"
+                >
+                    &times;
+                </button>
+
+                <h3 id="mix-title"></h3>
+
+                <div id="mix-description"></div>
+
+                <iframe
+                    id="mix-player"
+                    title="Featured PHAUNS DJ mixes"
+                    width="100%"
+                    height="166"
+                    allow="autoplay"
+                ></iframe>
+
+            </div>
+
+            <div
+                id="world-map"
+                role="region"
+                aria-label="Interactive world map of DJ mix locations"
+            ></div>
+
+
+            <div class="map-locations">
+
+                <h3>Explore by Location</h3>
+
+                <!-- Buttons are added here by js/globe.js -->
+                <ul id="location-list"></ul>
+
+            </div>
+
+        </section>
+
+
+    </main>
+
+
+    <footer>
+
+        <p>PHAUNS WRLD.</p>
+
+        <p>A Blend of many Sounds and Flavors.</p>
+
+        <ul class="social-links">
+            <li>
+                <a href="https://soundcloud.com/phauns-290538683" target="_blank" rel="noopener">
+                    <img src="images/soundcloud-white-icon.webp" alt="Phauns SoundCloud Page (opens in a new tab)">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.instagram.com/0fthefutur3/" target="_blank" rel="noopener">
+                    <img src="images/instagram-white-icon.webp" alt="@0fthefutur3 Instagram Page (opens in a new tab)">
+                </a>
+            </li>
+            <li>
+                <a href="https://www.youtube.com/@Phauns" target="_blank" rel="noopener">
+                    <img src="images/youtube-app-white-icon.webp" alt="Phauns YouTube Page (opens in a new tab)">
+                </a>
+            </li>
+        </ul>
+
+        <p>&copy; 2026 PHAUNS WRLD. All rights reserved.</p>
+
+    </footer>
+
+    <script type="module" src="js/globe.js"></script>
+
+</body>
+
+</html>
