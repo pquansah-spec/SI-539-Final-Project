@@ -110,7 +110,7 @@ locations.forEach(location => {
 
     marker.on("click", function () {
         showMix(location);
-         map.setView(location.coords, 6);
+         map.setView(location.coords, 8);
     showMix(location);
     });
 
