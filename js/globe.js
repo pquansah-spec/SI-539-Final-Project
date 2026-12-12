@@ -110,6 +110,8 @@ locations.forEach(location => {
 
     marker.on("click", function () {
         showMix(location);
+         map.setView(location.coords, 6);
+    showMix(location);
     });
 
 });
@@ -126,7 +128,7 @@ locations.forEach(location => {
 
     button.addEventListener("click", function () {
 
-        map.setView(location.coords, 10);
+        map.setView(location.coords, 6);
 
         showMix(location);
 
