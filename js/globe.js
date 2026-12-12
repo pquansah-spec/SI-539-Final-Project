@@ -93,7 +93,6 @@ function showMix(location) {
     popup.hidden = false;
 
 
-    popup.scrollIntoView({ behavior: "smooth", block: "nearest" });
 }
 
 
